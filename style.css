@@ -885,3 +885,18 @@ margin-bottom:15px;
 color:#BFC7D6;
 
 }
+/* ========================= */
+/* CONTACT LINK */
+/* ========================= */
+
+.contact-link{
+    color:#00D4FF;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+    word-break:break-word;
+}
+
+.contact-link:hover{
+    color:#ffffff;
+} 
