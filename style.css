@@ -118,49 +118,42 @@ header{
 /* Menu */
 
 .nav-links{
+        position:fixed;
+        top:15px;             /* Menjauhkan sedikit dari pinggir atas layar */
+        right:-100%;
+        width: 50vw;          /* Lebar sekitar separuh layar (sesuai ukuran screenshot Anda) */
+        max-width: 220px;
+        height: auto;         /* Tinggi mengikuti isi menu, tidak mentok sampai bawah */
+        max-height: 80vh;     /* Agar tidak meluap jika layar pendek */
+        background: rgba(8,18,41,.95);
+        backdrop-filter: blur(20px);
+        border-radius: 16px;  /* Membuat sudut kotak melengkung rapi */
 
-position:absolute;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 45px 15px 20px 15px; /* Padding atas (45px) memberi ruang agar tombol X tidak menutupi teks */
+        gap: 8px;            /* Memperkecil jarak antar menu agar 'Kontak' tidak terdorong keluar */
+        overflow-y: auto;     /* Menjaga jika layar sangat pendek */
 
-top:70px;
+        transition: .4s;
+    }
 
-right:-100%;
+    /* Menghilangkan bullet (titik-titik hijau) agar muat & rapi */
+    .nav-links li {
+        list-style: none;
+        width: 100%;
+    }
 
-width:180px;
-
-padding:20px;
-
-border-radius:16px;
-
-background:rgba(15,23,42,.95);
-
-backdrop-filter:blur(20px);
-
-display:flex;
-
-flex-direction:column;
-
-gap:15px;
-
-transition:.35s;
-
-}
-
-.nav-links a{
-
-    color:white;
-
-    text-decoration:none;
-
-    position:relative;
-
-    transition:.3s;
-
-    display:block;
-text-align:left;
-padding:8px 0;
-font-weight:500;
-
-}
+    .nav-links a {
+        font-size: 12px;      /* Ukuran teks diperkecil agar tidak tertekuk jelek */
+        line-height: 1.3;
+        padding: 4px 0;
+        width: 100%;
+        display: block;
+        text-align: left;
+    }
 
 .nav-links a:hover{
 
